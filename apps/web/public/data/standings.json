@@ -1,14 +1,14 @@
 {
   "rubricVersion": "3.2.0",
   "current": {
-    "ranAt": "2026-12-03T02:21:13.786Z",
+    "ranAt": "2026-12-03T05:16:21.067Z",
     "scores": {
       "AURA-GUARD": 62.5,
       "charkha": 73.9,
       "clip-radar": 49.8,
-      "complylite": 71.6,
+      "complylite": 72.2,
       "fix-broken-Terminal-Bench-2-Harbor-": 27.4,
-      "genex-prj": 61.7,
+      "genex-prj": 61.9,
       "git-workflow-assignment": 9.4,
       "himkara-manali": 50.4,
       "kisan_mitra": 72.9,
@@ -24,9 +24,9 @@
     }
   },
   "previous": {
-    "ranAt": "2026-11-21T11:04:54.632Z",
+    "ranAt": "2026-12-03T02:21:13.786Z",
     "scores": {
-      "AURA-GUARD": 62.4,
+      "AURA-GUARD": 62.5,
       "charkha": 73.9,
       "clip-radar": 49.8,
       "complylite": 71.6,
