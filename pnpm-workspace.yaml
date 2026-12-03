@@ -18,3 +18,9 @@ allowBuilds:
 onlyBuiltDependencies:
   - sharp
   - esbuild
+
+# Next.js pins postcss 8.4.31 exactly, which carries four open advisories.
+# Lifted to the fixed 8.5 line until Next ships with it; drop this once
+# `pnpm why postcss` shows next resolving >=8.5.23 on its own.
+overrides:
+  next>postcss: ^8.5.23
