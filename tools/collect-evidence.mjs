@@ -270,6 +270,21 @@ function pathSignals(paths) {
 /* ── readme prose ─────────────────────────────────────────────────────────── */
 
 /**
+ * Removes HTML tags, innermost first, until none are left, so nested pieces
+ * cannot join up into a new tag. The old single pass also kept an unclosed
+ * tag such as `<img src=x onerror=...` at the end of a README; a "<" that
+ * could still open a tag is now dropped, so no markup survives.
+ */
+export function stripHtml(text) {
+  let out = text;
+  for (let prev = null; prev !== out; ) {
+    prev = out;
+    out = out.replace(/<[^<>]*>/g, "");
+  }
+  return out.replace(/<(?=[a-z!/?])/gi, "");
+}
+
+/**
  * Pulls the first paragraph of real prose out of a README.
  *
  * A generated card that just repeats the one-line GitHub description says very
@@ -280,13 +295,14 @@ function pathSignals(paths) {
  * Headings, badge rows, HTML blocks, code fences and list items are skipped;
  * what survives is a sentence someone actually wrote.
  */
-function readmeLede(markdown) {
+export function readmeLede(markdown) {
   if (!markdown) return null;
 
-  const cleaned = markdown
-    .replace(/^---[\s\S]*?---/, "")        // front matter
-    .replace(/```[\s\S]*?```/g, "")        // fenced code
-    .replace(/<[^>]+>/g, "")                    // inline html
+  const cleaned = stripHtml(                     // inline html
+    markdown
+      .replace(/^---[\s\S]*?---/, "")      // front matter
+      .replace(/```[\s\S]*?```/g, ""),     // fenced code
+  )
     .replace(/!\[[^\]]*\]\([^)]*\)/g, "")   // images and badges
     .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1"); // links to their text
 
