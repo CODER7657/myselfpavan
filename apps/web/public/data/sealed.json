@@ -163,7 +163,7 @@
     },
     {
       "name": "saakshi",
-      "score": 66.7,
+      "score": 65.7,
       "tier": "legendary",
       "verdict": "promoted",
       "reason": null,
@@ -197,7 +197,7 @@
         {
           "id": "shipped",
           "label": "Shipped",
-          "earned": 3,
+          "earned": 2,
           "max": 13
         },
         {
