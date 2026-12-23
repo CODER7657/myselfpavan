@@ -37,7 +37,7 @@ export const ATTESTATIONS: Attestation[] = [
   {
     repo: "pramana",
     id: "pramana-suite",
-    label: "671 tests passing at 94% coverage",
+    label: "786 tests passing at 95% coverage",
     detail:
       "The suite and its coverage gate run in CI on every push; the run log shows the totals.",
     proof: "https://github.com/CODER7657/pramana/actions",
@@ -46,9 +46,9 @@ export const ATTESTATIONS: Attestation[] = [
   {
     repo: "pramana",
     id: "pramana-ap2-issue",
-    label: "Defect acknowledged upstream by Google",
+    label: "Upstream report, mechanism confirmed by Google",
     detail:
-      "Found while building against the AP2 reference SDK. Google confirmed the mechanism and invited a public issue.",
+      "Found while building against the AP2 reference SDK. Google confirmed the mechanism, classified it as intended behaviour and invited a public issue.",
     proof: "https://github.com/google-agentic-commerce/AP2/issues/339",
     weight: 4,
   },

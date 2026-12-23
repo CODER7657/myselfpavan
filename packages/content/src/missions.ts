@@ -92,7 +92,7 @@ export const missions: Mission[] = [
         thought: [
           "Scoring on test count, coverage, upstream acknowledgement and stack depth.",
           "Star count deliberately down-weighted — it measures reach, not rigour.",
-          "PRAMANA separates from the field by a wide margin. 671 tests, 94% coverage.",
+          "PRAMANA separates from the field by a wide margin. 786 tests, 95% coverage.",
         ],
       },
       {
@@ -103,8 +103,8 @@ export const missions: Mission[] = [
         needs: ["a1"],
         cost: 300,
         thought: [
-          "The AP2 finding asserts two upstream defects. Claims like that need checking.",
-          "AP2#339 resolves. AP2#340 resolves. Both public, both acknowledged.",
+          "The AP2 finding reports two upstream problems. Claims like that need checking.",
+          "AP2#339 resolves. AP2#340 resolves. Both public and still open. Google calls the first one intended.",
           "Claim stands.",
         ],
       },
