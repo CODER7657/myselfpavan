@@ -58,7 +58,7 @@ export const timeline: TimelineEntry[] = [
     org: "Independent research",
     kind: "build",
     detail:
-      "A deterministic verification gate for agent-initiated payments. 711 tests, a 65.3% mutation score, and a type-level distinction between an obligation that passed and one that was never checked.",
+      "A deterministic verification gate for agent-initiated payments. 786 tests, a 65.3% mutation score, and a type-level distinction between an obligation that passed and one that was never checked.",
     tags: ["AP2", "Policy-as-code", "Apache-2.0"],
   },
   {

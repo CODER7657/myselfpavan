@@ -6,7 +6,7 @@ import type { Project } from "./types";
  * Chosen by inspecting the repositories rather than by reading their READMEs:
  * commit count, presence of a real test suite, CI configuration, and whether
  * the layout is a project or a folder of loose files. Rarity follows that
- * inspection — the flat five-commit DApp is marked common and the 711-test
+ * inspection — the flat five-commit DApp is marked common and the 786-test
  * verification gate is marked mythic, because that is what they are.
  * Exploratory forks and coursework repositories were left out entirely.
  *
@@ -29,10 +29,10 @@ export const projects: Project[] = [
     agent: "cipher",
     stack: ["Python 3.13", "AP2", "SD-JWT", "Policy-as-code", "Pydantic", "pytest"],
     metrics: [
-      { label: "Tests", value: "711 passing" },
+      { label: "Tests", value: "786 passing" },
       { label: "Mutation score", value: "65.3%" },
-      { label: "Attack success", value: "53.8% → 0%" },
-      { label: "Licence", value: "Apache-2.0" },
+      { label: "Own attack set", value: "53.8% → 0%" },
+      { label: "AIP-style attacks open", value: "5" },
     ],
     repo: "https://github.com/CODER7657/pramana",
     demo: "https://pramana-gate.vercel.app",
@@ -83,7 +83,7 @@ export const projects: Project[] = [
     agent: "ledger",
     stack: ["TypeScript", "A2A", "W3C VC", "PostgreSQL"],
     metrics: [
-      { label: "Tests", value: "754" },
+      { label: "Tests", value: "817" },
       { label: "Agents", value: "5" },
       { label: "Ledger", value: "hash-chained" },
       { label: "Attacks shown", value: "6" },
@@ -125,11 +125,11 @@ export const projects: Project[] = [
     slug: "ap2-findings",
     name: "AP2 #339 / #340",
     classification: "Upstream Finding",
-    tagline: "Two defects found in Google's agent-payments code.",
+    tagline: "Two findings filed on Google's agent-payments code.",
     plain:
-      "While building the gate above, two real bugs turned up in Google's own payment software. Google confirmed them, and both are now public on their repository.",
+      "While building the gate above, two problems turned up in Google's own payment code. Google confirmed how the first one works but calls it intended, and both are now public on their repository.",
     summary:
-      "Building PRAMANA against Google's AP2 reference SDK surfaced two defects in its own verification path. Google confirmed the mechanism, classified it as intended behaviour, and invited a public issue — both are now filed upstream as an issue and a pull request.",
+      "Building PRAMANA against Google's AP2 reference SDK surfaced two problems in its verification path. Google confirmed the mechanism, classified it as intended behaviour, and invited a public issue. Both are now open upstream, as an issue and a pull request.",
     highlight:
       "The finding ships as an executable proof rather than a write-up: `pramana finding` mints two presentations against the installed SDK, runs AP2's own evaluators over each, prints the commit it ran against, and exits non-zero the day the defect stops reproducing.",
     rarity: "legendary",
@@ -139,7 +139,7 @@ export const projects: Project[] = [
       { label: "Issue", value: "AP2#339" },
       { label: "Pull request", value: "AP2#340" },
       { label: "Repro time", value: "~30 seconds" },
-      { label: "Status", value: "Acknowledged" },
+      { label: "Status", value: "open upstream" },
     ],
     repo: "https://github.com/google-agentic-commerce/AP2/issues/339",
     demo: null,
@@ -191,7 +191,7 @@ export const projects: Project[] = [
     metrics: [
       { label: "Doses leaked", value: "0 / 28" },
       { label: "Brands leaked", value: "0 / 28" },
-      { label: "Backend tests", value: "379" },
+      { label: "Backend tests", value: "740" },
       { label: "Status", value: "live" },
     ],
     repo: "https://github.com/CODER7657/kisan_mitra",
@@ -210,7 +210,7 @@ export const projects: Project[] = [
     summary:
       "Rules plus LightGBM rank every client and symbol each day; the top 50 go to the analyst with the rules fired, red flags and top model reasons. Measured on a simulated market with planted patterns, and it says so.",
     highlight:
-      "A live demo shows the real ranked queue on ten holdout days the model never saw, with the reasons behind every alert.",
+      "Reviewing 26 alerts a day, it finds 23 of the 25 or so planted cases with about 3 false alarms, on ten simulated days the model never saw.",
     rarity: "epic",
     agent: "warden",
     stack: ["FastAPI", "DuckDB", "LightGBM", "pandas"],
@@ -234,15 +234,15 @@ export const projects: Project[] = [
     plain:
       "A wellness chat companion where a message that may signal suicide risk gets a fixed safety reply and a helpline.",
     summary:
-      "A React and Express companion. With an LLM risk judge added to phrase rules, crisis recall on a sealed held-out set rose from 3/35 to 26/35, and a CI gate fails if it drops.",
+      "A React and Express companion. Rebuilt phrase rules in English, Hindi and Gujarati raised crisis recall on a new sealed set from 31/70 to 48/70, and a CI gate fails if it drops.",
     highlight:
-      "Measured, with its weakness stated: some crisis messages still get an ordinary reply, and the README says so.",
+      "Measured, with its weakness stated: 19 of 70 sealed crisis messages still get an ordinary reply, and the README says so.",
     rarity: "rare",
     agent: "oracle",
     stack: ["React", "Express", "Groq"],
     metrics: [
-      { label: "Crisis recall", value: "3/35 → 26/35" },
-      { label: "Held-out set", value: "sealed" },
+      { label: "Crisis recall", value: "31/70 → 48/70" },
+      { label: "Held-out set", value: "160, sealed" },
       { label: "CI gate", value: "recall may not drop" },
       { label: "Crisis reply", value: "fixed, no LLM" },
     ],
