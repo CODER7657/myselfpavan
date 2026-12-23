@@ -92,7 +92,7 @@ export const missions: Mission[] = [
         thought: [
           "Scoring on test count, coverage, upstream acknowledgement and stack depth.",
           "Star count deliberately down-weighted — it measures reach, not rigour.",
-          "PRAMANA separates from the field by a wide margin. 1,007 tests, 96% coverage.",
+          "PRAMANA separates from the field by a wide margin. 1,073 tests, 96% coverage.",
         ],
       },
       {
