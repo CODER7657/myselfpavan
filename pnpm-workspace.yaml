@@ -24,3 +24,5 @@ onlyBuiltDependencies:
 # `pnpm why postcss` shows next resolving >=8.5.23 on its own.
 overrides:
   next>postcss: ^8.5.23
+  # Vitest's vite, development only: 7.3.7 has a critical dev-server advisory.
+  "vite@>=7.0.0 <7.3.8": ^7.3.8
