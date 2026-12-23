@@ -4,17 +4,17 @@
   "records": [
     {
       "name": "clip-radar",
-      "score": 49.8,
+      "score": 50,
       "tier": "epic",
       "verdict": "promoted",
       "reason": null,
-      "commits": 16,
-      "pushedAt": "2026-11-19T13:17:59Z",
+      "commits": 18,
+      "pushedAt": "2026-12-23T16:06:18Z",
       "bands": [
         {
           "id": "depth",
           "label": "Depth of work",
-          "earned": 11.4,
+          "earned": 11.6,
           "max": 18
         },
         {
@@ -163,12 +163,12 @@
     },
     {
       "name": "saakshi",
-      "score": 65.7,
+      "score": 66.7,
       "tier": "legendary",
       "verdict": "promoted",
       "reason": null,
-      "commits": 167,
-      "pushedAt": "2026-09-07T10:38:47Z",
+      "commits": 172,
+      "pushedAt": "2026-12-23T14:51:58Z",
       "bands": [
         {
           "id": "depth",
@@ -197,7 +197,7 @@
         {
           "id": "shipped",
           "label": "Shipped",
-          "earned": 2,
+          "earned": 3,
           "max": 13
         },
         {
@@ -269,17 +269,17 @@
     },
     {
       "name": "trinetra",
-      "score": 67.9,
+      "score": 68,
       "tier": "legendary",
       "verdict": "promoted",
       "reason": null,
-      "commits": 55,
-      "pushedAt": "2026-12-03T05:45:10Z",
+      "commits": 57,
+      "pushedAt": "2026-12-23T16:06:24Z",
       "bands": [
         {
           "id": "depth",
           "label": "Depth of work",
-          "earned": 17.1,
+          "earned": 17.2,
           "max": 18
         },
         {
