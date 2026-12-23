@@ -37,7 +37,7 @@ export const ATTESTATIONS: Attestation[] = [
   {
     repo: "pramana",
     id: "pramana-suite",
-    label: "1,007 tests passing at 96% coverage",
+    label: "1,073 tests passing at 96% coverage",
     detail:
       "The suite and its coverage gate run in CI on every push; the run log shows the totals.",
     proof: "https://github.com/CODER7657/pramana/actions",
