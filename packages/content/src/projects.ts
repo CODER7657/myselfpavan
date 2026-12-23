@@ -6,7 +6,7 @@ import type { Project } from "./types";
  * Chosen by inspecting the repositories rather than by reading their READMEs:
  * commit count, presence of a real test suite, CI configuration, and whether
  * the layout is a project or a folder of loose files. Rarity follows that
- * inspection — the flat five-commit DApp is marked common and the 908-test
+ * inspection — the flat five-commit DApp is marked common and the 1,007-test
  * verification gate is marked mythic, because that is what they are.
  * Exploratory forks and coursework repositories were left out entirely.
  *
@@ -29,7 +29,7 @@ export const projects: Project[] = [
     agent: "cipher",
     stack: ["Python 3.13", "AP2", "SD-JWT", "Policy-as-code", "Pydantic", "pytest"],
     metrics: [
-      { label: "Tests", value: "908 passing" },
+      { label: "Tests", value: "1,007 passing" },
       { label: "Mutation score", value: "65.3%" },
       { label: "Own attack set", value: "53.8% → 0%" },
       { label: "AIP scenarios stopped", value: "3 of 14" },
