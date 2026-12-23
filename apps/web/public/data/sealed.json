@@ -57,17 +57,17 @@
     },
     {
       "name": "himkara-manali",
-      "score": 50.4,
+      "score": 51.1,
       "tier": "epic",
       "verdict": "promoted",
       "reason": null,
-      "commits": 4,
-      "pushedAt": "2026-11-18T10:21:36Z",
+      "commits": 6,
+      "pushedAt": "2026-12-23T16:17:30Z",
       "bands": [
         {
           "id": "depth",
           "label": "Depth of work",
-          "earned": 11.7,
+          "earned": 12.4,
           "max": 18
         },
         {
@@ -110,17 +110,17 @@
     },
     {
       "name": "marealta-goa",
-      "score": 49.4,
+      "score": 50.4,
       "tier": "epic",
       "verdict": "promoted",
       "reason": null,
-      "commits": 2,
-      "pushedAt": "2026-11-18T11:35:35Z",
+      "commits": 4,
+      "pushedAt": "2026-12-23T16:17:36Z",
       "bands": [
         {
           "id": "depth",
           "label": "Depth of work",
-          "earned": 10.7,
+          "earned": 11.7,
           "max": 18
         },
         {
