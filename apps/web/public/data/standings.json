@@ -1,6 +1,29 @@
 {
   "rubricVersion": "3.2.0",
   "current": {
+    "ranAt": "2026-12-24T10:26:04.578Z",
+    "scores": {
+      "AURA-GUARD": 62.8,
+      "charkha": 74,
+      "clip-radar": 50,
+      "complylite": 72.3,
+      "fix-broken-Terminal-Bench-2-Harbor-": 27.4,
+      "genex-prj": 62.5,
+      "git-workflow-assignment": 15.3,
+      "himkara-manali": 51.1,
+      "kisan_mitra": 73.7,
+      "marealta-goa": 50.4,
+      "pramana": 87.1,
+      "raksha-ai": 76.5,
+      "saakshi": 66.8,
+      "sujni-house": 48,
+      "trinetra": 68,
+      "twenty": 32.4,
+      "twinkal-ashay": 21.9,
+      "voice-emotion-detection": 75.1
+    }
+  },
+  "previous": {
     "ranAt": "2026-12-23T18:25:02.822Z",
     "scores": {
       "AURA-GUARD": 62.8,
@@ -14,29 +37,6 @@
       "kisan_mitra": 73.7,
       "marealta-goa": 50.4,
       "pramana": 87,
-      "raksha-ai": 76.5,
-      "saakshi": 66.8,
-      "sujni-house": 48,
-      "trinetra": 68,
-      "twenty": 32.4,
-      "twinkal-ashay": 21.9,
-      "voice-emotion-detection": 75.1
-    }
-  },
-  "previous": {
-    "ranAt": "2026-12-23T17:33:07.949Z",
-    "scores": {
-      "AURA-GUARD": 62.8,
-      "charkha": 74,
-      "clip-radar": 50,
-      "complylite": 72.3,
-      "fix-broken-Terminal-Bench-2-Harbor-": 27.4,
-      "genex-prj": 62.5,
-      "git-workflow-assignment": 15.3,
-      "himkara-manali": 51.1,
-      "kisan_mitra": 73.7,
-      "marealta-goa": 50.4,
-      "pramana": 86.8,
       "raksha-ai": 76.5,
       "saakshi": 66.8,
       "sujni-house": 48,
