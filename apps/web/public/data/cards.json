@@ -1,4 +1,17 @@
 {
   "model": "openai/gpt-oss-120b",
-  "cards": {}
+  "cards": {
+    "epihealth": {
+      "repo": "epihealth",
+      "classification": "Verification Gate",
+      "tagline": "The system shows an explicit warning when zone data cannot be retrieved.",
+      "plain": "It lets officials draw hazard zones on a map and warns people who are inside those zones.",
+      "summary": "The repository contains a Python backend and a TypeScript/HTML/CSS web front‑end organised into three top‑level directories. Zones are stored in PostgreSQL with PostGIS and the app falls back to a warning message if the database cannot be queried. The code includes ten test files, a GitHub Actions workflow and lint/type configuration. Documentation comprises a 4,885‑byte README and a single document in docs/. The project is licensed under MIT.",
+      "highlight": "The prototype must decide whether to show a warning when the zone database is unavailable, deliberately presenting an indeterminate state instead of silently assuming safety.",
+      "model": "openai/gpt-oss-120b",
+      "writtenAt": "2026-12-25T10:36:51.494Z",
+      "scoreAtWriting": 51.3,
+      "evidenceKey": "9c43039967fc"
+    }
+  }
 }
